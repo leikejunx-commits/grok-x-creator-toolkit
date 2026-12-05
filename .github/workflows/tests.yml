@@ -1,0 +1,24 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Run tests
+        run: pytest
+      - name: Run demo commands
+        run: |
+          python -m toolkit radar --demo > /tmp/radar.md
+          python -m toolkit originality --demo > /tmp/originality.md
+          python -m toolkit rewrite --demo > /tmp/rewrite.md
+          test -s /tmp/radar.md && test -s /tmp/originality.md && test -s /tmp/rewrite.md
