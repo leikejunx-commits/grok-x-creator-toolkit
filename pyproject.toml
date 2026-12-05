@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-x-creator-toolkit"
+version = "0.1.0"
+description = "A read-only, draft-only Grok toolkit for finding topics, checking originality, and rewriting casual Chinese short-form posts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "leikejun"}]
+dependencies = [
+  "httpx>=0.27",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "Pillow>=10.0"]
+
+[project.scripts]
+toolkit = "toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["toolkit*"]
+
+[tool.setuptools.package-data]
+toolkit = ["rewrite/style-guide.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
