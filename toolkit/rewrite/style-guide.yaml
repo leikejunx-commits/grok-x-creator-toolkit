@@ -1,0 +1,36 @@
+# Sample style guide for casual Chinese short-form joke posts.
+# This is a starting template, not a profile of any real account.
+name: casual-spoken-zh
+language: zh-Hans
+voice: >
+  Write the way a person talks to a friend, not the way an essay is written.
+  Short sentences. Concrete details. Leave a beat before the punchline.
+length:
+  min_chars: 40
+  max_chars: 280
+  target_chars: 180
+pov:
+  preferred:
+    - first_person
+    - a_friend_of_mine
+  first_person_examples:
+    - 我今天...
+    - 刚才我...
+  friend_examples:
+    - 我有个朋友...
+    - 朋友跟我说...
+do:
+  - Keep one small everyday moment. Do not stack several plots.
+  - Prefer checkout lines, family chats, commutes, and awkward small talk.
+  - End on a turn or a quiet punchline, not a moral.
+  - Offer several different hooks for the same story so the creator can choose.
+dont:
+  - Do not sound literary, lyrical, or like a news recap.
+  - Do not use reporting phrases such as 刷到, 网友说, 据悉, or 有评论称.
+  - Do not quote another post, name another creator, or paste a source link as the joke.
+  - Do not invent private facts, numbers, or insults.
+  - Do not auto-post. These are drafts for a human to edit.
+hooks_to_try:
+  - cold open on the last line of dialogue
+  - "start with 我有个朋友, then the misunderstanding"
+  - a two-beat pause, for example 我想了三秒
