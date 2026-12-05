@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sample-1001",
+    "joke_potential": 9.0,
+    "relatability": 9.0,
+    "originality_headroom": 8.0,
+    "overall": 8.7,
+    "reason": "结账时的答非所问已经有包袱，而且换成第一人称再讲一遍也不会显得在抄原文。",
+    "angle": "写成自己在收银台愣了三秒，把「办会员」听成了别的问题，保留两个三秒的停顿。"
+  },
+  {
+    "id": "sample-1002",
+    "joke_potential": 8.5,
+    "relatability": 9.0,
+    "originality_headroom": 8.0,
+    "overall": 8.5,
+    "reason": "办公室里大家围观一个小故障、最后还是坚持原判，场面很熟，也很好改成自己的视角。",
+    "angle": "不要复述「纸的问题」这句金句，改成你自己当时想说又没说的那句。"
+  },
+  {
+    "id": "sample-1003",
+    "joke_potential": 8.0,
+    "relatability": 9.5,
+    "originality_headroom": 7.0,
+    "overall": 8.2,
+    "reason": "家人催吃饭是超高频场景，笑点在于对话的不合逻辑，空间够，但类似段子也多，要注意细节。",
+    "angle": "换成一次具体的电话，用一句只有自己家才会说的话收尾，避免空泛的「妈妈催吃饭」。"
+  },
+  {
+    "id": "sample-1004",
+    "joke_potential": 7.5,
+    "relatability": 7.5,
+    "originality_headroom": 8.0,
+    "overall": 7.7,
+    "reason": "电梯里的礼貌误会很适合短段子，画面清楚，也容易写成旁观者视角。",
+    "angle": "从「我也跟着点了一下头」写起，再补前面发生了什么。"
+  },
+  {
+    "id": "sample-1005",
+    "joke_potential": 6.0,
+    "relatability": 7.0,
+    "originality_headroom": 5.0,
+    "overall": 6.0,
+    "reason": "天气反转是熟梗，还能用，但需要一个更具体的损失或动作，不然容易写成俏皮话。",
+    "angle": "加上一个具体后果，比如鞋子或者伞，不要只停留在「天气预报骗我」。"
+  },
+  {
+    "id": "sample-1006",
+    "joke_potential": 8.0,
+    "relatability": 8.5,
+    "originality_headroom": 8.0,
+    "overall": 8.2,
+    "reason": "两边同时亮出预约截图，是很强的办公室画面，复述空间大。",
+    "angle": "写成自己以为占理、亮出截图之后发现系统按另一套规则算的那一下。"
+  },
+  {
+    "id": "sample-1007",
+    "joke_potential": 1.0,
+    "relatability": 3.0,
+    "originality_headroom": 2.0,
+    "overall": 2.0,
+    "reason": "这是一条政策综述，没有日常生活的转折，不适合拿来写段子。",
+    "angle": ""
+  },
+  {
+    "id": "sample-1008",
+    "joke_potential": 8.0,
+    "relatability": 9.0,
+    "originality_headroom": 7.5,
+    "overall": 8.2,
+    "reason": "外卖放错门是高频瞬间，两个人同时对视门牌号，画面完整。",
+    "angle": "重点放在对视之后谁先开口，或者谁都没开口、只把袋子轻轻挪过去。"
+  }
+]
